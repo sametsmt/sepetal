@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopMind AI | Akıllı Alışveriş Asistanı</title>
+    <meta
+      name="description"
+      content="Yapay zeka destekli e-ticaret arama deneyimi ile ihtiyacına en uygun ürünleri keşfet."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="home-body">
+    <div class="hero-bg-glow"></div>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="logo">
+          <img 
+            src="images/logo.png" 
+            height="44"
+            style="margin-right:10px; border-radius:12px; vertical-align:middle;"
+          />
+          <span>SepetAI</span>
+        </a>
+
+        <nav class="top-nav">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="results.html">Ürünler</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">Yapay Zeka Destekli Ürün Arama Deneyimi</div>
+
+        <h1 class="hero-title">
+          Sadece ne istediğini yaz,
+          <span>en doğru ürünleri senin için bulalım.</span>
+        </h1>
+
+        <p class="hero-desc">
+          İhtiyacını yaz, yapay zeka analiz etsin ve en doğru ürünleri senin için seçsin.
+        </p>
+
+        <form id="searchForm" class="search-card">
+          <div class="search-input-wrap">
+            <span class="search-ai-icon">🤖</span>
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Örn: '2000 TL altı siyah koşu ayakkabısı' veya 'özel bir akşam yemeği için şık hediye'"
+              autocomplete="off"
+            />
+          </div>
+
+          <button type="submit" id="searchBtn" class="search-btn">
+            En İyisini Bul
+          </button>
+        </form>
+
+        <div id="loadingBox" class="loading-box hidden">
+          <div class="loading-spinner"></div>
+          <p>🤖 AI analiz yapıyor, senin için en iyi ürünler seçiliyor...</p>
+        </div>
+
+        <div class="quick-prompts">
+          <button class="prompt-chip" data-query="Uzun pil ömürlü kulaklık">
+            Uzun pil ömürlü kulaklık
+          </button>
+          <button class="prompt-chip" data-query="Öğrenci için laptop önerisi">
+            Öğrenci için laptop önerisi
+          </button>
+          <button class="prompt-chip" data-query="sevgiliye şık bir hediye">
+            Sevgiliye şık bir hediye
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <section class="features-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="mini-badge">Neden farklı?</span>
+          <h2>ShopMind AI sana sadece ürün göstermez, karar vermene yardım eder.</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🧠</div>
+            <h3>Akıllı Analiz</h3>
+            <p>
+              Yazdığın isteği yorumlar, fiyat, kullanım amacı ve ürün türüne göre filtreleme yapar.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Kişisel Tavsiye</h3>
+            <p>
+              Tüm sonuçlar arasından senin için en uygun 3 ürünü ayrıca önerir ve neden seçtiğini açıklar.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Hızlı Deneyim</h3>
+            <p>
+              Karmaşık filtrelerle uğraşmadan doğal dil ile arama yapabilir, daha hızlı karar verebilirsin.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 ShopMind AI — Yapay zeka destekli e-ticaret deneyimi</p>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

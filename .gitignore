@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+
+public/images/*.dmg
+public/images/*.docx
+public/images/*.pdf

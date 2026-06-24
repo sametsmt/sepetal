@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arama Sonuçları | ShopMind AI</title>
+    <meta
+      name="description"
+      content="Yapay zeka destekli ürün sonuçları ve önerilen ürünler."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="results-body">
+    <header class="topbar solid-topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">✨</span>
+          <span>ShopMind AI</span>
+        </a>
+
+        <nav class="top-nav">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="results.html" class="active-link">Ürünler</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="results-main">
+      <div class="container">
+        <section class="results-top">
+          <div>
+            <span class="mini-badge">AI Sonuç Sayfası</span>
+            <h1 class="results-title">Senin için bulunan ürünler</h1>
+            <p class="results-subtitle" id="queryInfo"></p>
+          </div>
+
+          <form id="resultsSearchForm" class="results-search">
+            <input
+              id="resultsSearchInput"
+              type="text"
+              placeholder="Yeni bir arama yap..."
+              autocomplete="off"
+            />
+            <button type="submit" class="search-btn small-btn">Tekrar Ara</button>
+          </form>
+        </section>
+
+        <section class="ai-panel">
+          <div class="ai-panel-header">
+            <div>
+              <span class="mini-badge">Öne Çıkanlar</span>
+              <h2>🤖 AI Tavsiye Edilen 3 Ürün</h2>
+            </div>
+            <p>
+              Yapay zeka, aramana göre fiyat, kategori ve kullanım amacını analiz ederek bu ürünleri öne çıkardı.
+            </p>
+          </div>
+
+          <div id="recommendedProducts" class="recommended-grid"></div>
+        </section>
+
+        <section class="products-section">
+          <div class="products-section-top">
+            <h2>Tüm Sonuçlar</h2>
+            <p id="productsCount"></p>
+          </div>
+
+          <div id="productsGrid" class="products-grid"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 ShopMind AI — Yapay zeka destekli e-ticaret deneyimi</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
